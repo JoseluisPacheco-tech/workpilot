@@ -1,7 +1,7 @@
 ;;; cap252.lsp - Ajusta la capacidad instalada a 252 ninos (U-1448)
 ;;; Uso en AutoCAD:  APPLOAD -> cap252.lsp
 ;;;   Abrir XREF-A-00.dwg  -> comando CAPA00  (etiquetas de salas y SUM)
-;;;   Abrir A-01.dwg       -> comando CAPA01  (tabla CAPACIDAD INSTALADA PROPUESTA)
+;;;   En cada lamina (A-01, A-02, CCTV-01, SYP-01...) -> CAPA01 (tabla PROPUESTA)
 ;;; Solo cambia el numero; conserva estilo, fuente y la palabra NINOS.
 
 (vl-load-com)
